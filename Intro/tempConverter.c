@@ -2,9 +2,9 @@
 /* for Celc <0 ; 300 > */
 
 #include <stdio.h>
+int fahr, celc;
 
-int main(){
-    int fahr, celc;
+int celcToFahr(){
     int lower, upper, step;
 
     lower = 0;
@@ -19,7 +19,12 @@ int main(){
         printf("%d\t%d\t\n",celc, fahr);
         celc = celc + step;
     }
+    return celc;
+}
+
+int main(){
     
+    celcToFahr();
 
     return 0;
 }

@@ -13,3 +13,4 @@ Tasks finished :
 |->8.Every word on a new line
 |->9.Word count histogram
 |->10.Frequency histogram
+|->11.print out longest char table
